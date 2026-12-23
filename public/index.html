@@ -21,15 +21,25 @@
 
   <!-- Deep-space luminous backdrop for liquid glass refraction -->
   <div class="cosmic-backdrop" aria-hidden="true">
+    <canvas id="scifiCanvas" class="scifi-canvas" data-role="ambient-bg" aria-hidden="true"></canvas>
     <div class="nebula nebula-cyan"></div>
     <div class="nebula nebula-violet"></div>
     <div class="nebula nebula-amber"></div>
     <div class="nebula nebula-indigo"></div>
     <div class="orbital-ring orbital-ring-1"></div>
     <div class="orbital-ring orbital-ring-2"></div>
-    <div class="starfield starfield-sm"></div>
-    <div class="starfield starfield-lg"></div>
-    <div class="star-grid"></div>
+    <div class="horizon-grid"></div>
+    <div class="hud-vignette"></div>
+  </div>
+
+  <!-- Subtle desktop viewport corner targeting reticles -->
+  <div class="hud-frame d-none d-lg-block" aria-hidden="true">
+    <span class="hud-corner hud-corner-tl"></span>
+    <span class="hud-corner hud-corner-tr"></span>
+    <span class="hud-corner hud-corner-bl"></span>
+    <span class="hud-corner hud-corner-br"></span>
+    <span class="hud-edge-label hud-edge-bl">SECTOR 04 // ABO-COSMOS</span>
+    <span class="hud-edge-label hud-edge-br">SIGNAL: LOCKED</span>
   </div>
 
   <!-- Floating Liquid Glass Navigation Capsule -->

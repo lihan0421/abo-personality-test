@@ -1,5 +1,6 @@
 import { apiFetch, escapeHtml, onAuthChange, refreshAuth, setUser, showToast } from './api.js';
 import { initRouter, navigate, registerRoute, renderCurrentRoute } from './router.js';
+import { initSciFiBackground } from './scifi-bg.js';
 import { renderHome } from './views/home.js';
 import { renderKnowledge } from './views/knowledge.js';
 import { renderTest } from './views/test.js';
@@ -91,6 +92,7 @@ registerRoute('/admin', renderAdmin, 'admin');
 registerRoute('/admin/:tab', renderAdmin, 'admin');
 
 onAuthChange(renderNavAuth);
+initSciFiBackground(document.getElementById('scifiCanvas'));
 initLiquidGlassLight();
 initRouter();
 
