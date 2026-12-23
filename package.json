@@ -1,0 +1,15 @@
+{
+  "name": "abo-personality-test",
+  "version": "1.0.0",
+  "description": "ABO宇宙人格测试网站 — 基于ABO宇宙人格理论的在线测试平台与内容管理系统",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "express": "^4.21.2"
+  }
+}
